@@ -76,8 +76,8 @@ with lib;
         mango.extraConfig = mkIf config.mango.enable ''
           key_mode=common
           bind=SUPER+CTRL,Q,spawn,qs -p /home/${username}/.config/lockscreen
-          bind=SUPER,F23,spawn,qs ipc call listenerSvc setShowBadges true
-          bind=NONE,F24,spawn,qs ipc call listenerSvc setShowBadges false
+          bind=SUPER,code:201,spawn,qs ipc call listenerSvc setShowBadges true
+          bind=NONE,code:202,spawn,qs ipc call listenerSvc setShowBadges false
 
           key_mode=default
           bind=SUPER,N,spawn,mango-open-network-panel
